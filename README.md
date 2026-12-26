@@ -1,4 +1,4 @@
-# MinMaxCode-task-orchestrator
+# MiniMaxCode-task-orchestrator
 任务拆解调度是一款多模型协作插件：主 Agent 先把复杂任务拆成带依赖和验收标准的子任务，你在侧边页为每个子任务选择模型并确认，插件再按分配并发交给不同模型的子代理执行，实时回写进度与结果，并支持独立验收与汇总交付。
 ## 环境要求
 - MiniMax Code 桌面版（使用本地对话；SSH / 云端会话不显示侧边栏）
