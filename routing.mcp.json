@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "mcpServers": {
+    "routing": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["./routing-server.mjs"],
+      "env": {},
+      "description": "任务拆解面板的服务端：读写本会话的拆解清单与每个子任务的模型分配。",
+      "timeout": 30000
+    }
+  }
+}
